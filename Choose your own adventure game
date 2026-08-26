@@ -1,0 +1,47 @@
+name = input("What is your name?")
+print("Welcome", name, "to the adventure")
+answer = input("You are on a crossection, you have two choices left or right? ")
+
+if answer == "left":
+    answer = input("You have come across a river, you can either walk around it or swim across it. Type walk to walk around the river "
+    "and swim to swim across it. ").lower()
+    if answer == "walk":
+        answer = input("You chose to walk around the river, you are tired from the long walk. You can either eat unknown rasberries from the tree" \
+        "for energy or drink water from river. Type eat if you want to eat rasberries and drink if you want to drink water: ").lower()
+        if answer == "eat":
+            print("You got poisened by the berries! Better luck next time. ")
+    
+        elif answer == "drink":
+            answer = input("You are not tired anymore! You have crossed the river as well! Where do you wanna go next? The Castle or The cottage ").lower()
+        
+            if answer == "The castle":
+                print("You got shot by the soldiers protecting the castle. Better luck next time. ")
+
+            elif answer == "The cottage":
+                print("You meet a witch! She was really angry with you in her cottage. ")
+            else:
+                print("Not a valid option, You lose. ")
+
+elif answer == "right":
+    answer = input("You come to a bridge, it looks wobbly do you want to cross it or head back? Type cross if you wish to cross and go back if you wish to go back. ").lower()
+    if answer == "cross":
+        print("Congratulation! You have solved all the challenges and won the game! ")
+
+    elif answer == "go back":
+        print(name, "wishes to head back, come back soon! ")
+    else: 
+        print("Not a valid option, You lose. ")
+
+else:
+    print("Not a valid option, You lose. ")
+
+
+
+
+    
+            
+
+
+
+
+      
